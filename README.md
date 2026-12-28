@@ -4,7 +4,7 @@
 
 I spent almost six years in operations before IT. Now I work at an MSP supporting Microsoft environments, and I'm working toward cloud operations on AWS.
 
-[![LinkedIn](./assets/badges/linkedin-profile.svg)](https://www.linkedin.com/in/patrickbobbitt) [![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=flat-square&logo=gmail)](mailto:patrickbobbitt.tech+github@gmail.com) ![My top certifications](./assets/badges/top-certs.svg)
+[![LinkedIn](./assets/badges/linkedin-profile.svg)](https://www.linkedin.com/in/patrickbobbitt) [![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=flat-square&logo=gmail)](mailto:patrickbobbitt.tech+github@gmail.com) [![My top certifications](./assets/badges/top-certs.svg)](https://www.credly.com/users/patrick-bobbitt)
 
 ## Tools I use
 
@@ -36,7 +36,7 @@ I spent almost six years in operations before IT. Now I work at an MSP supportin
 
 ## Education and certifications
 
-[![B.S. Cloud & Network Engineering at WGU, in progress](./assets/badges/wgu-in-progress.svg)](https://wgu.edu) ![AWS SAA](./assets/badges/aws-solutions-architect.svg) ![AWS CCP](./assets/badges/aws-cloud-practitioner.svg) ![Security+](https://img.shields.io/badge/CompTIA-Security%2B-red?style=flat-square&logo=comptia) ![Network+](https://img.shields.io/badge/CompTIA-Network%2B-orange?style=flat-square&logo=comptia) ![A+](https://img.shields.io/badge/CompTIA-A%2B-yellow?style=flat-square&logo=comptia) ![Linux](https://img.shields.io/badge/LPI-Linux_Essentials-blue?style=flat-square&logo=linux) ![ITIL](https://img.shields.io/badge/ITIL_4-Foundations-lightgrey?style=flat-square)
+[![B.S. Cloud & Network Engineering at WGU, in progress](./assets/badges/wgu-in-progress.svg)](https://wgu.edu) [![AWS Certified Solutions Architect Associate](./assets/badges/aws-solutions-architect.svg)](https://www.credly.com/badges/267db363-a79c-4295-a107-febbe59da7f8/public_url) [![AWS Certified Cloud Practitioner](./assets/badges/aws-cloud-practitioner.svg)](https://www.credly.com/badges/3bf1f483-3f01-4206-88df-a3b5a1f59364/public_url) [![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-red?style=flat-square&logo=comptia)](https://www.credly.com/badges/4df84b17-da9f-4d5c-9589-bf74e20981bc/public_url) [![CompTIA Network+](https://img.shields.io/badge/CompTIA-Network%2B-orange?style=flat-square&logo=comptia)](https://www.credly.com/badges/39beadcc-1419-4e93-a69d-6337ab6a65b0/public_url) [![CompTIA A+](https://img.shields.io/badge/CompTIA-A%2B-yellow?style=flat-square&logo=comptia)](https://www.credly.com/badges/cf2ab170-f540-4bad-9356-e161596fc036/public_url) [![LPI Linux Essentials](https://img.shields.io/badge/LPI-Linux_Essentials-blue?style=flat-square&logo=linux)](https://www.credly.com/badges/37522158-335e-4951-b83a-feef0637015a/public_url) [![ITIL 4 Foundation](https://img.shields.io/badge/ITIL_4-Foundations-lightgrey?style=flat-square)](https://www.peoplecert.org/public-profile?ed=XCHu3ZqUTNJZsRD7ohFrrJDXq3BRolCm)
 
 
 

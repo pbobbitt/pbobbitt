@@ -15,10 +15,10 @@ I spent almost six years in operations before IT. Now I work at an MSP supportin
 ## Things I've built
 
 <p align="center">
-<a href="https://github.com/pbobbitt/windows-domain-from-code"><img src="assets/card-domain.png" width="400" alt="Windows domain from code: A fresh test network in about 30 minutes."></a>
-<a href="https://github.com/pbobbitt/hybrid-cloud-dr"><img src="assets/card-failover.png" width="400" alt="The office goes down, Azure takes over: Two designs, one costs less and one switches faster."></a>
-<img src="assets/card-pipeline.png" width="400" alt="Merge to main and it's live: A GitHub Actions pipeline that updates an Azure app.">
-<a href="https://github.com/pbobbitt/enterprise-hybrid-homelab"><img src="assets/card-homelab.png" width="400" alt="A company network with one way in: Servers, staff and guests are kept apart."></a>
+<a href="https://github.com/pbobbitt/windows-domain-from-code"><img src="assets/card-domain.png" width="400" alt="Windows domain from code: A fresh test network in about 30 minutes. Infrastructure as code, Automation."></a>
+<a href="https://github.com/pbobbitt/hybrid-cloud-dr"><img src="assets/card-failover.png" width="400" alt="The office goes down, Azure takes over: Two designs, one costs less and one switches faster. Disaster recovery, High availability."></a>
+<img src="assets/card-pipeline.png" width="400" alt="Merge to main and it's live: A GitHub Actions pipeline that updates an Azure app. CI/CD.">
+<a href="https://github.com/pbobbitt/enterprise-hybrid-homelab"><img src="assets/card-homelab.png" width="400" alt="A company network with one way in: Servers, staff and guests are kept apart. Networking, Security."></a>
 </p>
 
 ## Right now I'm working on
@@ -29,9 +29,9 @@ I spent almost six years in operations before IT. Now I work at an MSP supportin
 ## More of my work
 
 <p align="center">
-<a href="https://github.com/pbobbitt/enterprise-rag-infra"><img src="assets/card-rag.png" width="278" alt="A private chatbot for company files: Staff ask it instead of pasting files into public AI."></a>
-<img src="assets/card-doc-finder.png" width="278" alt="A document finder that uses AI last: It only pays for AI when cheaper lookups find nothing.">
-<a href="https://github.com/pbobbitt/csv-to-entra-id-users"><img src="assets/card-m365.png" width="278" alt="CSV to Entra ID users: A Python script that turns a spreadsheet into accounts."></a>
+<a href="https://github.com/pbobbitt/enterprise-rag-infra"><img src="assets/card-rag.png" width="278" alt="A private chatbot for company files: Staff ask it instead of pasting files into public AI. AI, Security."></a>
+<img src="assets/card-doc-finder.png" width="278" alt="A document finder that uses AI last: It only pays for AI when cheaper lookups find nothing. AI, Infrastructure as code.">
+<a href="https://github.com/pbobbitt/csv-to-entra-id-users"><img src="assets/card-m365.png" width="278" alt="CSV to Entra ID users: A Python script that turns a spreadsheet into accounts. Automation, Identity."></a>
 </p>
 
 ## Education and certifications

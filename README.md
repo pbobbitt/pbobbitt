@@ -4,7 +4,7 @@
 
 I spent almost six years in operations before IT. Now I work at an MSP supporting Microsoft environments, and I'm working toward cloud operations on AWS.
 
-[![LinkedIn](./assets/badges/linkedin-profile.svg)](https://www.linkedin.com/in/patrickbobbitt) [![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=flat-square&logo=gmail)](mailto:patrickbobbitt.tech+github@gmail.com) ![AWS SAA](./assets/badges/aws-solutions-architect.svg)
+[![LinkedIn](./assets/badges/linkedin-profile.svg)](https://www.linkedin.com/in/patrickbobbitt) [![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=flat-square&logo=gmail)](mailto:patrickbobbitt.tech+github@gmail.com) ![My top certifications](./assets/badges/top-certs.svg)
 
 ## Tools I use
 

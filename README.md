@@ -4,12 +4,12 @@
 
 I spent almost six years in operations before IT. Now I work at an MSP supporting Microsoft environments, and I'm working toward cloud operations on AWS.
 
-[![LinkedIn](./assets/badges/linkedin-profile.svg)](https://www.linkedin.com/in/patrickbobbitt) [![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=flat-square&logo=gmail)](mailto:patrickbobbitt.tech+github@gmail.com) [![My top certifications](./assets/badges/top-certs.svg)](https://www.credly.com/users/patrick-bobbitt)
+<a href="https://www.linkedin.com/in/patrickbobbitt"><img src="assets/badges/linkedin-profile.png" height="20" alt="LinkedIn"></a> <a href="mailto:patrickbobbitt.tech+github@gmail.com"><img src="assets/badges/email.png" height="20" alt="Email"></a> <a href="https://www.credly.com/users/patrick-bobbitt"><img src="assets/badges/top-certs.png" height="20" alt="My top certifications"></a>
 
 ## Tools I use
 
 <p align="center">
-<img src="assets/tools/aws.svg" width="66" alt="AWS"><img src="assets/tools/terraform.svg" width="66" alt="Terraform"><img src="assets/tools/python.svg" width="66" alt="Python"><img src="assets/tools/linux.svg" width="66" alt="Linux"><img src="assets/tools/bash.svg" width="66" alt="Bash"><img src="assets/tools/git.svg" width="66" alt="Git"><img src="assets/tools/azure.svg" width="66" alt="Azure"><img src="assets/tools/docker.svg" width="66" alt="Docker"><img src="assets/tools/powershell.svg" width="66" alt="PowerShell"><img src="assets/tools/windows.svg" width="66" alt="Windows"><img src="assets/tools/ansible.svg" width="66" alt="Ansible"><img src="assets/tools/githubactions.svg" width="66" alt="GitHub Actions">
+<img src="assets/tools/aws.png" width="66" alt="AWS"><img src="assets/tools/terraform.png" width="66" alt="Terraform"><img src="assets/tools/python.png" width="66" alt="Python"><img src="assets/tools/linux.png" width="66" alt="Linux"><img src="assets/tools/bash.png" width="66" alt="Bash"><img src="assets/tools/git.png" width="66" alt="Git"><img src="assets/tools/azure.png" width="66" alt="Azure"><img src="assets/tools/docker.png" width="66" alt="Docker"><img src="assets/tools/powershell.png" width="66" alt="PowerShell"><img src="assets/tools/windows.png" width="66" alt="Windows"><img src="assets/tools/ansible.png" width="66" alt="Ansible"><img src="assets/tools/githubactions.png" width="66" alt="GitHub Actions">
 </p>
 
 ## Things I've built
@@ -36,7 +36,7 @@ I spent almost six years in operations before IT. Now I work at an MSP supportin
 
 ## Education and certifications
 
-[![B.S. Cloud & Network Engineering at WGU, in progress](./assets/badges/wgu-in-progress.svg)](https://wgu.edu) [![AWS Certified Solutions Architect Associate](./assets/badges/aws-solutions-architect.svg)](https://www.credly.com/badges/267db363-a79c-4295-a107-febbe59da7f8/public_url) [![AWS Certified Cloud Practitioner](./assets/badges/aws-cloud-practitioner.svg)](https://www.credly.com/badges/3bf1f483-3f01-4206-88df-a3b5a1f59364/public_url) [![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-red?style=flat-square&logo=comptia)](https://www.credly.com/badges/4df84b17-da9f-4d5c-9589-bf74e20981bc/public_url) [![CompTIA Network+](https://img.shields.io/badge/CompTIA-Network%2B-orange?style=flat-square&logo=comptia)](https://www.credly.com/badges/39beadcc-1419-4e93-a69d-6337ab6a65b0/public_url) [![CompTIA A+](https://img.shields.io/badge/CompTIA-A%2B-yellow?style=flat-square&logo=comptia)](https://www.credly.com/badges/cf2ab170-f540-4bad-9356-e161596fc036/public_url) [![LPI Linux Essentials](https://img.shields.io/badge/LPI-Linux_Essentials-blue?style=flat-square&logo=linux)](https://www.credly.com/badges/37522158-335e-4951-b83a-feef0637015a/public_url) [![ITIL 4 Foundation](https://img.shields.io/badge/ITIL_4-Foundation-lightgrey?style=flat-square)](https://www.peoplecert.org/public-profile?ed=XCHu3ZqUTNJZsRD7ohFrrJDXq3BRolCm)
+<a href="https://wgu.edu"><img src="assets/badges/wgu-in-progress.png" height="20" alt="B.S. Cloud &amp; Network Engineering at WGU, in progress"></a> <a href="https://www.credly.com/badges/267db363-a79c-4295-a107-febbe59da7f8/public_url"><img src="assets/badges/aws-solutions-architect.png" height="20" alt="AWS Certified Solutions Architect Associate"></a> <a href="https://www.credly.com/badges/3bf1f483-3f01-4206-88df-a3b5a1f59364/public_url"><img src="assets/badges/aws-cloud-practitioner.png" height="20" alt="AWS Certified Cloud Practitioner"></a> <a href="https://www.credly.com/badges/4df84b17-da9f-4d5c-9589-bf74e20981bc/public_url"><img src="assets/badges/security-plus.png" height="20" alt="CompTIA Security+"></a> <a href="https://www.credly.com/badges/39beadcc-1419-4e93-a69d-6337ab6a65b0/public_url"><img src="assets/badges/network-plus.png" height="20" alt="CompTIA Network+"></a> <a href="https://www.credly.com/badges/cf2ab170-f540-4bad-9356-e161596fc036/public_url"><img src="assets/badges/a-plus.png" height="20" alt="CompTIA A+"></a> <a href="https://www.credly.com/badges/37522158-335e-4951-b83a-feef0637015a/public_url"><img src="assets/badges/linux-essentials.png" height="20" alt="LPI Linux Essentials"></a> <a href="https://www.peoplecert.org/public-profile?ed=XCHu3ZqUTNJZsRD7ohFrrJDXq3BRolCm"><img src="assets/badges/itil-4.png" height="20" alt="ITIL 4 Foundation"></a>
 
 
 
@@ -44,4 +44,4 @@ I spent almost six years in operations before IT. Now I work at an MSP supportin
 
 I'm always happy to talk about cloud, networking or homelabs.
 
-[![LinkedIn](./assets/badges/linkedin-profile.svg)](https://www.linkedin.com/in/patrickbobbitt) [![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=flat-square&logo=gmail)](mailto:patrickbobbitt.tech+github@gmail.com)
+<a href="https://www.linkedin.com/in/patrickbobbitt"><img src="assets/badges/linkedin-profile.png" height="20" alt="LinkedIn"></a> <a href="mailto:patrickbobbitt.tech+github@gmail.com"><img src="assets/badges/email.png" height="20" alt="Email"></a>

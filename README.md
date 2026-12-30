@@ -18,7 +18,7 @@ I spent almost six years in operations before IT. Now I work at an MSP supportin
 <a href="https://github.com/pbobbitt/windows-domain-from-code"><img src="assets/card-domain.png" width="400" alt="Windows domain from code: A fresh test network in about 30 minutes. Infrastructure as code, Automation."></a>
 <a href="https://github.com/pbobbitt/hybrid-cloud-dr"><img src="assets/card-failover.png" width="400" alt="The office goes down, Azure takes over: Two designs, one costs less and one switches faster. Disaster recovery, High availability."></a>
 <img src="assets/card-pipeline.png" width="400" alt="Merge to main and it's live: A GitHub Actions pipeline that updates an Azure app. CI/CD.">
-<a href="https://github.com/pbobbitt/enterprise-hybrid-homelab"><img src="assets/card-homelab.png" width="400" alt="A company network with one way in: Servers, staff and guests are kept apart. Networking, Security."></a>
+<a href="https://github.com/pbobbitt/secure-office-network"><img src="assets/card-homelab.png" width="400" alt="A company network with one way in: Servers, staff and guests are kept apart. Networking, Security."></a>
 </p>
 
 ## Right now I'm working on

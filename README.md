@@ -29,7 +29,7 @@ I spent almost six years in operations before IT. Now I work at an MSP supportin
 ## More of my work
 
 <p align="center">
-<a href="https://github.com/pbobbitt/enterprise-rag-infra"><img src="assets/card-rag.png" width="278" alt="A private chatbot for company files: Staff ask it instead of pasting files into public AI. AI, Security."></a>
+<img src="assets/card-rag.png" width="278" alt="A private chatbot for company files: Staff ask it instead of pasting files into public AI. AI, Security.">
 <a href="https://github.com/pbobbitt/document-finder-infra"><img src="assets/card-doc-finder.png" width="278" alt="A document finder that uses AI last: It only pays for AI when cheaper lookups find nothing. AI, Infrastructure as code."></a>
 <a href="https://github.com/pbobbitt/csv-to-entra-id-users"><img src="assets/card-m365.png" width="278" alt="CSV to Entra ID users: A Python script that turns a spreadsheet into accounts. Automation, Identity."></a>
 </p>

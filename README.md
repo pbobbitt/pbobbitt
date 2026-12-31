@@ -9,7 +9,7 @@ I spent almost six years in operations before IT. Now I work at an MSP supportin
 ## Tools I use
 
 <p align="center">
-<img src="assets/tools/aws.png" width="66" alt="AWS"><img src="assets/tools/terraform.png" width="66" alt="Terraform"><img src="assets/tools/python.png" width="66" alt="Python"><img src="assets/tools/linux.png" width="66" alt="Linux"><img src="assets/tools/bash.png" width="66" alt="Bash"><img src="assets/tools/git.png" width="66" alt="Git"><img src="assets/tools/azure.png" width="66" alt="Azure"><img src="assets/tools/docker.png" width="66" alt="Docker"><img src="assets/tools/powershell.png" width="66" alt="PowerShell"><img src="assets/tools/windows.png" width="66" alt="Windows"><img src="assets/tools/ansible.png" width="66" alt="Ansible"><img src="assets/tools/githubactions.png" width="66" alt="GitHub Actions">
+<img src="assets/tools-1.png" width="396" alt="AWS, Terraform, Python, Linux, Bash, Git"><img src="assets/tools-2.png" width="396" alt="Azure, Docker, PowerShell, Windows, Ansible, GitHub Actions">
 </p>
 
 ## Things I've built
